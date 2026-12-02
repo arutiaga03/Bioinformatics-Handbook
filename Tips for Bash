@@ -8,3 +8,18 @@ It will also provide potential shortcuts when using the command.
 
 Basic commands:
 
+Try it out for yourself!
+
+1. mkdir bash_exercise
+this creates a folder to practice on
+
+2. cd bash_exercise
+moves you into the folder you've just created
+
+3. touch sample_a.txt
+creates an empty text file
+
+4. ls
+lists files under the current folder
+
+You should see sample_a.txt
