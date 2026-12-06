@@ -51,3 +51,41 @@ find = Search for files and directories
 ps = Display information about running processes
 apt-get or yum = Install, update, and manage software packages
 shutdown = Schedule a system shutdown or reboot
+
+Here's an example as to how to type and view the first and last few lines of each file made:
+
+First we use touch to make a file, our example will be: touch ExampleNotes.txt
+
+To edit and add to our text file we will use nano: nano ExampleNotes.txt
+
+In the txt file we will add
+
+Line 1
+
+Line 2
+
+Line 3 
+
+Line 4
+
+Line 5
+
+Line 6
+
+Once you complete it, you will press Ctrl + X to exit out and save the edits in the file
+
+To view the first 3 lines of the text you will use the "head" command: head -n 3 ExampleNotes.txt
+
+You will see the following 
+Line 1
+Line 2 
+Line 3
+
+Now for the last 3 lines of the text, you will use the "tail" command: tail -n 3 ExampleNotes.txt
+
+You will see the following 
+Line 4
+Line 5
+Line 6
+
+Congratulations! You now know how to create, edit, and view a file that you create. 
