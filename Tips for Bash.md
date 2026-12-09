@@ -83,6 +83,8 @@ mv backup.txt notes_backup.txt
 
 #9. List the files:
 ls -l
+you should see 'notes.txt' and 'notes_backup.txt'.
+You want to use 'ls' for a simple list of files or 'ls -l' for detailed list
 
 ## Nano
 
