@@ -32,9 +32,35 @@ print(len(genes))
 for gene in genes:
     print(gene)
 
-## How to read a TSfile
+### Filter items with a condition
 
-### Open a TSV file
+for genes in gene:
+    if gene != "Gene2":
+        print(gene)
+
+## How to read a TSVfile
+
+### Check your working directory
+
+import os
+
+print(os.getcwd())
+
+### Open a TSV file and read it line by line
 with open("read_measurements.tsv", "r") as file:
     for line in file:
         print(line.strip())
+
+## How to run the scripts
+
+There are 2 different ways to run a script for python. One involves Pycharm and the other is in our own terminal. We will show you how to run a script on both systems. 
+
+### Running a script on Pycharm
+
+Click the green "Run" button next to your script, and make sure the active Python interpreter at the bottom right matches the environment where your packages are installed.
+
+### Running a script on your Terminal 
+
+You must first find your scripts folder and run:
+
+python3 script_name.py
