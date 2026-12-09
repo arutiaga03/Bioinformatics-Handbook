@@ -21,6 +21,18 @@ sudo apt install -y curl jq unzip tree = Installs "curl" "jq" "unzip" and "tree"
 
 echo "All tools installed successfully!" = When it has completed you can have it tell you it finished.
 
+## Check your Disk space and file sizes
+
+Before you begin downloading large files and create output files, you need to make sure you have enough space and see how big each file is. 
+
+### Check your available space (GB/MB):
+
+df -h
+
+### Check the size of each file in the directory 
+
+du -sh * 
+
 ## Screens:
 
 If you are doing a project that requires long running commands, screens provide a way to continue within another shell without needing to be on the internet. You can have multiple open and running at the same time. 
