@@ -193,6 +193,33 @@ wc -c	= Counts bytes
 
 wc -m	= Counts characters
 
+### Try this command in bash
+
+```
+printf '%s\n' sample_a sample_a sample_b sample_a sample_c sample_b | sort |uniq -c
+
+
+```
+'printf' prints one label per line
+'|' passes output of one command to the next
+'sort' matches labels next to each other
+'uniq -c' counts each group.
+
+
+The following counts should be present:
+```
+3 sample_a
+2 sample_b
+1 sample_c
+```
+Try it for yourself!
+
+Remove '| sort' and run the command again.
+
+Why does 'sample_a' appear on several output lines?
+
+'uniq' groups only neighboring lines, so repeated labels have to be together for it to count as one group
+
 ### Examples:
 
 Alex
